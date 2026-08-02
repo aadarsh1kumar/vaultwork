@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #0c1220;
+}
+
+* {
+  scrollbar-color: #253253 #131b2e;
+}
+
+::selection {
+  background-color: #2bb67340;
+}
